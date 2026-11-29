@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPackage name="%ModName%" modversion="1.0.0">
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
+  <Item file="%ModDir%/Content/Items/GameBoy.xml" />
+  <Other file="%ModDir%/Content/border.png" />
+  <Other file="%ModDir%/Content/Items/gameboy.png" />
+  <Other file="%ModDir%/Content/Items/gameboy_icon.png" />
+  <!-- Roblox DOORS: Game Boy Edition by NanoBunTV, GPL-3.0. Copied to the ROM folder on startup. -->
+  <Other file="%ModDir%/Content/ROMs/doors.gb" />
+  <Other file="%ModDir%/Content/ROMs/doors.gbc" />
+  <Other file="%ModDir%/Content/ROMs/README.txt" />
+  <Other file="%ModDir%/Content/ROMs/COPYING" />
+  <!-- SameBoy's open-source boot ROMs (MIT). Copied to the ROM folder's BIOS subfolder on startup. -->
+  <Other file="%ModDir%/Content/ROMs/BIOS/dmg_boot.bin" />
+  <Other file="%ModDir%/Content/ROMs/BIOS/cgb_boot.bin" />
+  <Other file="%ModDir%/Content/ROMs/BIOS/LICENSE.txt" />
+</ContentPackage>

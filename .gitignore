@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+dist/
+*.user
+.vs/
+
+# ROMs and saves are never committed
+*.gb
+*.gbc
+*.sav
+*.highscore
+
+# Local scratch
+_temp/
+.claude/settings.local.json
+TestRoms/
+UserBuildData.props
+
+# The bundled homebrew ROMs (GPL-3.0, NanoBunTV) are part of the mod
+!ContentPackageBuilder/Content/ROMs/*.gb
+!ContentPackageBuilder/Content/ROMs/*.gbc

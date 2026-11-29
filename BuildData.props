@@ -1,0 +1,23 @@
+<Project>
+  <PropertyGroup>
+    <!--
+    IMPORTANT: Don't make use of special (ie: spaces / : ; , \ < > ?) (periods "." are good) and non-english characters in the ModName.
+     -->
+    <ModName>Retrotrauma</ModName>
+    <RepositoryURL></RepositoryURL>
+
+    <!--
+    Enables the use of Publicized assemblies in place of the standard Barotrauma assemblies, allowing access to members that were
+    previously restricted by access modifiers. Enable only if you know what you are doing.
+     -->
+    <UsePublicizedAssemblies>false</UsePublicizedAssemblies>
+
+    <!--
+    Builds stage into dist\ (D21). Never the game folder: copy dist\Retrotrauma into
+    LocalMods yourself, or point ModDeployDir somewhere else in UserBuildData.props.
+     -->
+    <ModDeployDir>$(MSBuildThisFileDirectory)dist</ModDeployDir>
+  </PropertyGroup>
+
+  <Import Project="UserBuildData.props" Condition="Exists('$(MSBuildThisFileDirectory)UserBuildData.props')" />
+</Project>

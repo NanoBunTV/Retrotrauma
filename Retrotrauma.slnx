@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/ClientProject/">
+    <Project Path="ClientProject/WindowsClient.csproj" />
+  </Folder>
+  <Folder Name="/ServerProject/">
+    <Project Path="ServerProject/WindowsServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CoreHarness/CoreHarness.csproj" />
+  </Folder>
+  <Project Path="ContentPackageBuilder/ContentPackageBuilder.csproj" />
+</Solution>

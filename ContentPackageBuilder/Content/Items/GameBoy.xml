@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Game Boy handheld (D16). Hold it and press the use button (left mouse) to open the
+  console window. The RetroHandheld component lives in the plugin assembly.
+-->
+<Items>
+  <Item
+    name="Game Boy"
+    identifier="retrotrauma_gameboy"
+    description="A battered handheld game console that somehow still works. Hold it and press the use button to play. Put your own .gb or .gbc cartridges (ROM files) in the Retrotrauma ROMs folder."
+    category="Misc"
+    tags="smallitem,retrotrauma_gameboy"
+    Scale="0.16"
+    cargocontaineridentifier="metalcrate"
+    impactsoundtag="impact_metal_light">
+
+    <!-- D23: about 300 marks at outpost and city general stores. -->
+    <Price baseprice="300" minavailable="1" maxavailable="2" canbespecial="false">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" />
+    </Price>
+
+    <!-- D22: cheap electronics, no skill requirement. -->
+    <Fabricate suitablefabricators="fabricator" requiredtime="15">
+      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="fpgacircuit" />
+      <RequiredItem identifier="copper" />
+    </Fabricate>
+
+    <Deconstruct time="10">
+      <Item identifier="plastic" />
+      <Item identifier="copper" />
+    </Deconstruct>
+
+    <InventoryIcon texture="%ModDir%/Content/Items/gameboy_icon.png" sourcerect="0,0,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Items/gameboy.png" sourcerect="0,0,96,158" depth="0.55" origin="0.5,0.5" />
+    <Body width="90" height="150" density="20" />
+
+    <Holdable slots="Any,RightHand+LeftHand" holdpos="35,-15" handle1="-10,-30" handle2="10,-30" holdangle="0" aimable="false" msg="ItemMsgPickUpSelect" />
+
+    <RetroHandheld />
+  </Item>
+</Items>

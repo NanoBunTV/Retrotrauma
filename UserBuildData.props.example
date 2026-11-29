@@ -1,0 +1,9 @@
+<Project>
+  <!--
+    Optional. Copy to UserBuildData.props (git-ignored) to override build settings on
+    your machine only. By default builds stage into dist\ (BuildData.props).
+  -->
+  <PropertyGroup>
+    <!-- <ModDeployDir>H:\Programs\Steam Library\steamapps\common\Barotrauma\LocalMods</ModDeployDir> -->
+  </PropertyGroup>
+</Project>

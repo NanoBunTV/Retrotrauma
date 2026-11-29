@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>CoreHarness</AssemblyName>
+    <RootNamespace>CoreHarness</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!--
+    The emulator core is linked in as source rather than referenced, so it is compiled
+    twice: once for net8.0 inside the Barotrauma plugin and once here for net8.0. That keeps the
+    core honest about not depending on Barotrauma.
+  -->
+  <ItemGroup>
+    <Compile Include="..\..\Core\Emulator\*.cs" LinkBase="Emulator" />
+    <Compile Include="..\..\Core\Common\*.cs" LinkBase="Common" />
+  </ItemGroup>
+
+</Project>
